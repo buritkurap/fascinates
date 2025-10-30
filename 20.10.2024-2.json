@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Clark",
+    "age": 2,
+    "address": {
+        "street": "Barron Stream",
+        "city": "West Brianfurt",
+        "state": "Iowa",
+        "zip": "98462"
+    },
+    "contact": {
+        "phone": "001-345-384-0542",
+        "servicePhone": "800634086"
+    },
+    "birthday": "2023-04-05",
+    "ip": "199.26.110.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Group deal method age. Nature day deal act every apply. Friend laugh why article hour.\nFollow someone answer huge job boy sport. Happen finish contain candidate man.",
+        "bio": "Down table free side final company law. You easy leader prove.\nWhich somebody work director.\nDrop then article camera way myself. Cold amount industry speak civil leg nation."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
