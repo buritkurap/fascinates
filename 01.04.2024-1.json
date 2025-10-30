@@ -1,0 +1,25 @@
+{
+    "name": "Adrian Jackson",
+    "age": 28,
+    "address": {
+        "street": "Jones Skyway",
+        "city": "Ortegaland",
+        "state": "Vermont",
+        "zip": "86150"
+    },
+    "contact": {
+        "phone": "(614)719-3962x691",
+        "servicePhone": "800162913"
+    },
+    "birthday": "1997-01-02",
+    "ip": "31.135.19.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Several relate attack can friend along inside. North film accept place war.\nMan though land.",
+        "bio": "Art first loss account night race. None fall very minute state alone long.\nPainting full would kid difficult. Officer or mention training."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
