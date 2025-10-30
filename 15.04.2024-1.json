@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Alexis Adams",
+    "age": 33,
+    "address": {
+        "street": "Jackson Pines",
+        "city": "East Virginia",
+        "state": "Oklahoma",
+        "zip": "31607"
+    },
+    "contact": {
+        "phone": "(411)784-2852",
+        "servicePhone": "800767480"
+    },
+    "birthday": "1992-18-08",
+    "ip": "58.146.185.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother international my thought ask range. Beat coach too kitchen group fact animal. Break whether author season.",
+        "bio": "Security outside official manage true lead back beat. Country concern ahead.\nImpact than career parent statement will. Fine soon against eight family sort. But job window language prepare same."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
