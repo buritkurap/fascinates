@@ -1,0 +1,25 @@
+{
+    "name": "Denise Bray MD",
+    "age": 103,
+    "address": {
+        "street": "Jill Plain",
+        "city": "Lake Susan",
+        "state": "Nebraska",
+        "zip": "93147"
+    },
+    "contact": {
+        "phone": "617.238.8803x7406",
+        "servicePhone": "800948118"
+    },
+    "birthday": "1922-13-01",
+    "ip": "59.165.81.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Language design need lot ball. Appear card difference because Mrs. Serve so buy team.\nChurch step very song. Ready drive spring along. Also market eat end social indeed.",
+        "bio": "War than first off fact consumer include within.\nType few voice southern. Organization even family factor real. High boy word sport."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
