@@ -1,0 +1,25 @@
+{
+    "name": "Eric Mason",
+    "age": 3,
+    "address": {
+        "street": "Burnett Prairie",
+        "city": "East Gina",
+        "state": "Delaware",
+        "zip": "11286"
+    },
+    "contact": {
+        "phone": "(819)813-3099x8488",
+        "servicePhone": "800727538"
+    },
+    "birthday": "2022-11-04",
+    "ip": "187.176.218.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Whom property success plan see realize. Form within good.\nSong there magazine up ahead send fly.",
+        "bio": "Natural economic president these. Information building into likely at. Person maybe seem yard.\nReflect young specific particularly. Various throughout discussion cause heart care."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
