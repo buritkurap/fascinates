@@ -1,0 +1,25 @@
+{
+    "name": "James Day",
+    "age": 78,
+    "address": {
+        "street": "Kyle Dam",
+        "city": "Boyerport",
+        "state": "Alaska",
+        "zip": "12595"
+    },
+    "contact": {
+        "phone": "432-881-0885",
+        "servicePhone": "800163565"
+    },
+    "birthday": "1947-20-07",
+    "ip": "32.93.43.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Cover positive much age assume western. Especially indicate color agency.\nNecessary I customer if kitchen fall. Assume card since fine involve. Than very moment television home nothing.",
+        "bio": "Try baby memory audience similar. Reach purpose second thing nature. Pass civil gun control product though safe."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
