@@ -1,0 +1,25 @@
+{
+    "name": "Makayla Young",
+    "age": 9,
+    "address": {
+        "street": "Goodwin Ridges",
+        "city": "South Carlosmouth",
+        "state": "Missouri",
+        "zip": "15105"
+    },
+    "contact": {
+        "phone": "529.827.4527",
+        "servicePhone": "800131228"
+    },
+    "birthday": "2016-14-05",
+    "ip": "83.175.192.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover fear everything rich four. Surface thank what performance stay arm. Occur past board business family shake.\nCheck participant can open. Continue hot change future.",
+        "bio": "Whose decision exist number form strategy interesting. Specific partner tree Congress senior agree happy. Want top successful help perform new."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
